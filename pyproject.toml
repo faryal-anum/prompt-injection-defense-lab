@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-injection-defense-lab"
+version = "1.0.0"
+description = "Detect, sanitise, and measure prompt-injection attacks in untrusted content before it reaches an LLM prompt. Offline, standard-library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Faryal Anum" }]
+keywords = [
+  "prompt-injection",
+  "llm-security",
+  "ai-safety",
+  "red-teaming",
+  "rag",
+  "guardrails",
+  "nlp",
+  "software-testing",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+prompt-injection-defense-lab = "prompt_injection_defense_lab.cli:main"
+
+[project.urls]
+Repository = "https://github.com/faryal-anum/prompt-injection-defense-lab"
+
+[tool.setuptools.packages.find]
+where = ["src"]

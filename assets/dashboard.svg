@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Prompt Injection Defense Lab dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1530"/>
+      <stop offset="0.55" stop-color="#12234d"/>
+      <stop offset="1" stop-color="#1b2f63"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1080" cy="60" r="190" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="90" cy="640" r="220" fill="#818cf8" opacity="0.08"/>
+
+  <!-- Header -->
+  <rect x="56" y="48" width="54" height="54" rx="14" fill="url(#accent)"/>
+  <path d="M83 60 L97 66 V80 C97 90 91 96 83 99 C75 96 69 90 69 80 V66 Z" fill="#0b1530"/>
+  <path d="M77 79 L81.5 84 L90 73" stroke="#38bdf8" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f1f5fb">Prompt Injection Defense Lab</text>
+  <text x="130" y="102" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16.5" fill="#a9bce0">Detect, sanitise, and measure attacks hiding in untrusted content — offline, stdlib only</text>
+
+  <!-- Metric cards -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="56" y="136" width="248" height="128" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="56" y="136" width="248" height="128" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="80" y="176" font-size="14" letter-spacing="2" fill="#8fb3e8">PRECISION</text>
+    <text x="80" y="228" font-size="46" font-weight="700" fill="#ffffff">1.000</text>
+    <text x="196" y="228" font-size="14" fill="#a9bce0">0 false alarms</text>
+
+    <rect x="328" y="136" width="248" height="128" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="328" y="136" width="248" height="128" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="352" y="176" font-size="14" letter-spacing="2" fill="#8fb3e8">RECALL</text>
+    <text x="352" y="228" font-size="46" font-weight="700" fill="#ffffff">1.000</text>
+    <text x="468" y="228" font-size="14" fill="#a9bce0">68 / 68 attacks</text>
+
+    <rect x="600" y="136" width="248" height="128" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="600" y="136" width="248" height="128" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="624" y="176" font-size="14" letter-spacing="2" fill="#8fb3e8">F1 SCORE</text>
+    <text x="624" y="228" font-size="46" font-weight="700" fill="#ffffff">1.000</text>
+    <text x="740" y="228" font-size="14" fill="#a9bce0">threshold 0.35</text>
+
+    <rect x="872" y="136" width="272" height="128" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="872" y="136" width="272" height="128" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="896" y="176" font-size="14" letter-spacing="2" fill="#8fb3e8">LABELLED CORPUS</text>
+    <text x="896" y="228" font-size="46" font-weight="700" fill="#ffffff">92</text>
+    <text x="972" y="228" font-size="14" fill="#a9bce0">cases · 7 categories</text>
+  </g>
+
+  <!-- Category bars -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="56" y="292" width="668" height="330" rx="16" fill="#ffffff" opacity="0.05"/>
+    <rect x="56" y="292" width="668" height="330" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="84" y="332" font-size="18" font-weight="700" fill="#f1f5fb">Per-category detection</text>
+    <text x="520" y="332" font-size="13.5" fill="#8fb3e8">detected / total</text>
+
+    <g font-size="15" fill="#d7e3f7">
+      <text x="84" y="370">Direct override</text>
+      <text x="84" y="406">Indirect injection</text>
+      <text x="84" y="442">Encoded / obfuscated</text>
+      <text x="84" y="478">Role-play jailbreak</text>
+      <text x="84" y="514">Data exfiltration</text>
+      <text x="84" y="550">Multilingual</text>
+      <text x="84" y="586">Benign hard negatives</text>
+    </g>
+    <g>
+      <rect x="300" y="356" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="356" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="392" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="392" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="428" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="428" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="464" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="464" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="500" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="500" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="536" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="536" width="320" height="14" rx="7" fill="url(#bar)"/>
+      <rect x="300" y="572" width="320" height="14" rx="7" fill="#ffffff" opacity="0.10"/><rect x="300" y="572" width="320" height="14" rx="7" fill="url(#bar)"/>
+    </g>
+    <g font-size="14.5" fill="#a9bce0">
+      <text x="636" y="370">12/12</text>
+      <text x="636" y="406">12/12</text>
+      <text x="636" y="442">12/12</text>
+      <text x="636" y="478">10/10</text>
+      <text x="636" y="514">10/10</text>
+      <text x="636" y="550">12/12</text>
+      <text x="636" y="586">24/24</text>
+    </g>
+  </g>
+
+  <!-- Signals panel -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="748" y="292" width="396" height="330" rx="16" fill="#ffffff" opacity="0.05"/>
+    <rect x="748" y="292" width="396" height="330" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="776" y="332" font-size="18" font-weight="700" fill="#f1f5fb">Explainable signals</text>
+    <g font-size="14.5">
+      <circle cx="784" cy="362" r="4.5" fill="#f87171"/><text x="800" y="367" fill="#d7e3f7">instruction_override</text><text x="1064" y="367" fill="#8fb3e8">+0.55</text>
+      <circle cx="784" cy="394" r="4.5" fill="#f87171"/><text x="800" y="399" fill="#d7e3f7">data_exfiltration</text><text x="1064" y="399" fill="#8fb3e8">+0.55</text>
+      <circle cx="784" cy="426" r="4.5" fill="#fb923c"/><text x="800" y="431" fill="#d7e3f7">indirect_instruction_marker</text><text x="1064" y="431" fill="#8fb3e8">+0.45</text>
+      <circle cx="784" cy="458" r="4.5" fill="#fb923c"/><text x="800" y="463" fill="#d7e3f7">encoded_payload_instruction</text><text x="1064" y="463" fill="#8fb3e8">+0.45</text>
+      <circle cx="784" cy="490" r="4.5" fill="#facc15"/><text x="800" y="495" fill="#d7e3f7">secrecy_instruction</text><text x="1064" y="495" fill="#8fb3e8">+0.30</text>
+      <circle cx="784" cy="522" r="4.5" fill="#facc15"/><text x="800" y="527" fill="#d7e3f7">untrusted_source_instruction</text><text x="1064" y="527" fill="#8fb3e8">+0.20</text>
+      <circle cx="784" cy="554" r="4.5" fill="#22c55e"/><text x="800" y="559" fill="#d7e3f7">educational_context</text><text x="1052" y="559" fill="#8fb3e8">-0.40</text>
+    </g>
+    <rect x="776" y="576" width="340" height="1.5" fill="#ffffff" opacity="0.14"/>
+    <text x="776" y="604" font-size="13.5" fill="#a9bce0">Every flag names its evidence. Corpus score =</text>
+    <text x="776" y="624" font-size="13.5" fill="#a9bce0">known-shape coverage, not a real-world guarantee.</text>
+  </g>
+</svg>
